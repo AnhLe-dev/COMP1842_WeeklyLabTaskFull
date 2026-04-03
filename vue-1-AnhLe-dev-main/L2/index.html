@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Vue Mastery</title>
+    <!-- Import Styles -->
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <!-- Import Vue.js -->
+    <script src="https://unpkg.com/vue@3.0.11/dist/vue.global.js"></script>
+    <!-- gắn vue vào thư mục -->
+  </head>
+  <body>
+    <div id="app">
+      <h1>{{ product }}</h1>
+      <!-- const app = Vue.createApp({Options Object}) => product là một object được gọi bên main.js  -->
+      <!-- Solution -->
+      <p>{{ description }}</p>
+    </div>
+
+    <!-- Import App -->
+    <script src="./main.js"></script>
+
+    <!-- Mount App -->
+    <script>
+      const mountedApp = app.mount("#app");
+      // sử dụng DOM id là app để gắn vue vào
+    </script>
+  </body>
+</html>
+
+<!-- LÊ ĐỨC ANH -GCH22082 -->
